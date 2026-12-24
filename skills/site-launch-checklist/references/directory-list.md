@@ -44,6 +44,7 @@ Full catalog of directories for software product submissions. Submit in tier ord
 | Software Advice | softwareadvice.com | 85 | Gartner-owned. |
 | F6S | f6s.com | 75 | Startup programs. |
 | SourceForge | sourceforge.net | 88 | Open source + SaaS. |
+| Tool Index | toolindex.net | 71 | Free with a link back (about 8 weeks wait) or Fast Track $19.99. Submit API and MCP server. |
 | Slashdot | slashdot.org | 90 | Tech news + directory. |
 | Crunchbase | crunchbase.com | 91 | Company profile. |
 | AngelList | angel.co | 88 | Startup database. |
