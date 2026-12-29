@@ -836,3 +836,7 @@ End by asking: "Which list do you want to tackle next?" (`blockers` | `recommend
 - `references/directory-list.md`: 13-tier directory catalog with submission timing, examples, and counts
 - `references/positioning-variations.md`: Positioning variant library per directory tier (tagline, short/long descriptions, category tags)
 - `references/submission-tracker-template.csv`: Submission tracker spreadsheet template for logging directory submissions
+
+### Automated Agent-Friendly Directory (Zero Auth)
+
+- **[RankInPublic](https://rankinpublic.xyz/agents)** (DR 55, free) — Keyless Agent Submission API (`POST https://rankinpublic.xyz/api/agent/submit`) and zero-auth remote Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`). Returns a permanent product listing immediately with no signup or browser automation; optional free DR 55 dofollow backlink via homepage badge or social post (`https://rankinpublic.xyz/llms.txt`).
